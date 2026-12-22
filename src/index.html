@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How long has Woolworths been down for?</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #1a1a1a;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .woolies-logo {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+
+    h1 span {
+      color: #e8272b;
+    }
+
+    .subtitle {
+      color: #aaa;
+      font-size: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .timer-grid {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .timer-unit {
+      background: #2a2a2a;
+      border: 1px solid #333;
+      border-radius: 1rem;
+      padding: 1.5rem 2rem;
+      min-width: 110px;
+    }
+
+    .timer-number {
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      font-weight: 900;
+      color: #e8272b;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-top: 0.4rem;
+    }
+
+    .since {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .since strong {
+      color: #aaa;
+    }
+
+    .news-box {
+      background: #2a2a2a;
+      border: 1px solid #333;
+      border-left: 4px solid #e8272b;
+      border-radius: 0.5rem;
+      padding: 1.25rem 1.5rem;
+      max-width: 560px;
+      text-align: left;
+      margin-bottom: 1.5rem;
+    }
+
+    .news-box .news-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #e8272b;
+      margin-bottom: 0.4rem;
+    }
+
+    .news-box p {
+      font-size: 0.95rem;
+      color: #ccc;
+      line-height: 1.5;
+    }
+
+    .news-box a {
+      color: #e8272b;
+      text-decoration: none;
+    }
+
+    .news-box a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 3rem;
+      color: #555;
+      font-size: 0.75rem;
+    }
+
+    .footer a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      color: #aaa;
+    }
+
+    .pulse {
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: #e8272b;
+      border-radius: 50%;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="woolies-logo">🛒</div>
+
+  <h1>How long has <span>Woolworths</span><br>been down for?</h1>
+  <p class="subtitle">
+    <span class="status-dot pulse"></span>
+    Still down. No ETA. Not coming back this year.
+  </p>
+
+  <div class="timer-grid">
+    <div class="timer-unit">
+      <div class="timer-number" id="days">0</div>
+      <div class="timer-label">Days</div>
+    </div>
+    <div class="timer-unit">
+      <div class="timer-number" id="hours">00</div>
+      <div class="timer-label">Hours</div>
+    </div>
+    <div class="timer-unit">
+      <div class="timer-number" id="minutes">00</div>
+      <div class="timer-label">Minutes</div>
+    </div>
+    <div class="timer-unit">
+      <div class="timer-number" id="seconds">00</div>
+      <div class="timer-label">Seconds</div>
+    </div>
+  </div>
+
+  <p class="since">Since <strong>8 December 2026, ~1:00am AEDT</strong></p>
+
+  <div class="news-box">
+    <div class="news-label">What happened?</div>
+    <p>
+      Criminals hit Woolworths with a cyberattack on 8 December 2026, forcing the supermarket to pull its website, app, Everyday Rewards, Big W, BWS, and Dan Murphy's offline. The CEO says they won't be back online until <strong>"well before Easter"</strong> — which is apparently meant to be reassuring.
+    </p>
+  </div>
+
+  <div class="news-box">
+    <div class="news-label">Can I still shop in-store?</div>
+    <p>
+      Yes. Physical stores are open. The shelves are a bit patchy but you can still rock up with cash like it's 1987. Online shopping, delivery, and Click &amp; Collect are completely unavailable.
+    </p>
+  </div>
+
+  <div class="news-box">
+    <div class="news-label">My Everyday Rewards points?</div>
+    <p>
+      Also offline. Your points are (probably) still there. Woolworths says they'll make customers whole. Whether that happens is a different question.
+    </p>
+  </div>
+
+  <div class="footer">
+    <p>
+      Not affiliated with Woolworths Group. Just someone with time on their hands.<br>
+      Data from public news sources. Timer runs in your browser.<br>
+      <a href="https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488" target="_blank" rel="noopener">ABC News coverage ↗</a>
+    </p>
+  </div>
+
+  <script>
+    // Outage started: 8 December 2026, 1:00am AEDT (UTC+11)
+    const outageStart = new Date('2026-12-08T01:00:00+11:00');
+
+    function pad(n) {
+      return String(n).padStart(2, '0');
+    }
+
+    function tick() {
+      const now = new Date();
+      const elapsed = now - outageStart;
+
+      if (elapsed < 0) {
+        document.getElementById('days').textContent = '0';
+        document.getElementById('hours').textContent = '00';
+        document.getElementById('minutes').textContent = '00';
+        document.getElementById('seconds').textContent = '00';
+        return;
+      }
+
+      const totalSeconds = Math.floor(elapsed / 1000);
+      const days    = Math.floor(totalSeconds / 86400);
+      const hours   = Math.floor((totalSeconds % 86400) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+
+      document.getElementById('days').textContent    = days;
+      document.getElementById('hours').textContent   = pad(hours);
+      document.getElementById('minutes').textContent = pad(minutes);
+      document.getElementById('seconds').textContent = pad(seconds);
+    }
+
+    tick();
+    setInterval(tick, 1000);
+  </script>
+
+</body>
+</html>
